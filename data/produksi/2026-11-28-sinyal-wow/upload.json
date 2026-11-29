@@ -1,0 +1,13 @@
+{
+ "video_id": "EUtPPuheCGs",
+ "url": "https://youtu.be/EUtPPuheCGs",
+ "status": "private",
+ "diminta": "private",
+ "diunggah": "2026-11-29T02:57:14.577090+00:00",
+ "thumbnail": true,
+ "jadwal_diminta": "2026-11-29T12:00:00Z",
+ "jadwal_tercatat": "2026-11-29T12:00:00Z",
+ "captions": false,
+ "captions_error": "<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"Request had insufficient authentication scopes.\". Details:",
+ "playlist": "PLReKJMMdRVXs"
+}

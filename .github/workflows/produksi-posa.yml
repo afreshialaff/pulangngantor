@@ -15,6 +15,9 @@ on:
       privacy:
         description: "public | unlisted | private"
         default: "public"
+      publish_at:
+        description: "jadwal tayang (tahap upload), mis. 2026-11-29T19:00:00+07:00; kosong = langsung sesuai privacy"
+        default: ""
 
 permissions:
   contents: write
@@ -42,6 +45,7 @@ jobs:
       - name: Upload ke YouTube
         if: github.event.inputs.tahap == 'upload'
         env:
+          PUBLISH_AT: ${{ github.event.inputs.publish_at }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -61,7 +65,8 @@ jobs:
           if [ ! -f "$D/thumbnail.jpg" ]; then gh release download "produksi-$TGL" -p thumbnail.jpg -D "$D" || echo "thumbnail tidak ada di release"; fi
           THUMB=""; [ -f "$D/thumbnail.jpg" ] && THUMB="--thumb $D/thumbnail.jpg"
           CAP=""; [ -f "$D/subtitle.srt" ] && CAP="--captions $D/subtitle.srt"
-          python tools/upload.py --video out/video.mp4 --meta "$D/metadata.json" $THUMB $CAP \
+          SCH=""; [ -n "$PUBLISH_AT" ] && SCH="--publish-at $PUBLISH_AT"
+          python tools/upload.py --video out/video.mp4 --meta "$D/metadata.json" $THUMB $CAP $SCH \
             --privacy "${{ github.event.inputs.privacy }}" --result "$D/upload.json"
 
       - name: Publikasikan video yang sudah diunggah

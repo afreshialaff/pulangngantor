@@ -1,0 +1,15 @@
+{
+ "status": "lolos",
+ "diperiksa": "2026-11-29",
+ "oleh": "keputusan pemilik: minta dijadwalkan tayang 29 Nov 2026 19.00 WIB (chat)",
+ "video": "sinyal_wow_pulang_ngantor.mp4; 1080x1920, 24 fps, 115,2 dtk",
+ "durasi_detik": 115.2,
+ "loudness_lufs": -14.4,
+ "true_peak_dbtp": -1.5,
+ "qc_agen": "lembar kontak 1 fps, transisi, subtitle, sudut watermark; decode bersih, tanpa black frame. Cacat kecil bawaan klip: S06, S09, S12; bekas tipis penghapusan bintang bila diperbesar",
+ "qc_lint": "GAGAL hanya durasi 115,2 dtk di luar 87-95 (pemilik meminta 1,5-2,5 menit)",
+ "belum_diverifikasi": [
+  "audio, musik, pelafalan, dan sinkron suara-subtitle belum didengarkan agen",
+  "tidak ada pemeriksa fakta terpisah"
+ ]
+}

@@ -29,8 +29,16 @@ def main():
     ap.add_argument("--result", required=True)
     ap.add_argument("--privacy", default=None, choices=["public", "private", "unlisted"])
     ap.add_argument("--captions", default=None)
+    ap.add_argument("--publish-at", default=None, help="RFC3339, mis. 2026-11-29T19:00:00+07:00; video diunggah private lalu tayang otomatis")
     a = ap.parse_args()
     privacy = a.privacy or (cfg["upload"]["mode"] if cfg["upload"]["mode"] in ("public", "private", "unlisted") else "private")
+    publish_at = None
+    if a.publish_at:
+        t = dt.datetime.fromisoformat(a.publish_at.replace("Z", "+00:00"))
+        if t.tzinfo is None or t < dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=5):
+            sys.exit("--publish-at harus berzona waktu dan minimal 5 menit ke depan; upload dibatalkan")
+        publish_at = t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        privacy = "private"  # syarat YouTube untuk jadwal
     m = json.load(open(a.meta, encoding="utf-8"))
     body = {
         "snippet": {
@@ -48,6 +56,8 @@ def main():
             "embeddable": True,
         },
     }
+    if publish_at:
+        body["status"]["publishAt"] = publish_at
     yt = guarded_service()
     req = yt.videos().insert(part="snippet,status", body=body,
                              media_body=MediaFileUpload(a.video, chunksize=8 * 1024 * 1024, resumable=True))
@@ -60,6 +70,9 @@ def main():
     real = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
     out = {"video_id": vid, "url": f"https://youtu.be/{vid}", "status": real.get("privacyStatus"),
            "diminta": privacy, "diunggah": dt.datetime.now(dt.timezone.utc).isoformat(), "thumbnail": False}
+    if publish_at:
+        out["jadwal_diminta"] = publish_at
+        out["jadwal_tercatat"] = real.get("publishAt")  # dibaca ulang dari YouTube
     if a.thumb and os.path.exists(a.thumb):
         try:
             yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(a.thumb)).execute()

@@ -12,7 +12,7 @@
 | 2026-11-24-bumi-berhenti-5-detik (Short) | **SUDAH TAYANG** publik 26 Nov 2026 (X-e9THx36F8), masuk playlist | Selesai. Jangan diunggah ulang. Subtitle sudah terbakar di video |
 | 2026-11-22-ramayana-2-rama | **SUDAH TERUPLOAD** (konfirmasi pemilik 27 Nov 2026; 1r8pRi2lhck). upload.json masih mencatat private dan subtitle API gagal | Jangan diunggah atau dijadwalkan ulang. Belum dipastikan: status publik dan subtitle manual |
 | 2026-11-27-pareidolia-hantu (Short) | **SUDAH TAYANG** public 28 Nov 2026 (0Bp9u1RSxys), thumbnail dan playlist berhasil; subtitle API gagal (scope), subtitle sudah terbakar | Selesai. Jangan diunggah ulang. Lihat review.json: koreksi angka 58% hanya di deskripsi |
-| 2026-11-28-sinyal-wow (Short) | Tahap rakit selesai: `Downloads/SINYAL-WOW/sinyal_wow_ringan.mp4` (115,2 dtk) | Menunggu pemilik menonton. Belum diunggah. Belum diberi jadwal tayang |
+| 2026-11-28-sinyal-wow (Short) | **SUDAH TAYANG** public 29 Nov 2026 (EUtPPuheCGs), thumbnail dan playlist berhasil; subtitle API gagal (scope), subtitle sudah terbakar | Selesai. Jangan diunggah ulang |
 | 2026-11-22-ramayana-3-pengasingan-perang | riset, scenes.json, pelafalan | prompt_video, gambar |
 | 2026-11-22-ramayana-4-moksa | riset, scenes.json, pelafalan | prompt_video, gambar |
 
@@ -119,3 +119,7 @@ Catatan run 25 Nov 2026: Part 1 tidak perlu estimasi kredit baru (gambar, klip, 
 - Bintang Gemini dihapus; saat diperbesar masih ada bekas tipis di beberapa latar bergaris. SynthID (tak terlihat) tetap ada.
 - qc_lint short: GAGAL hanya durasi (115,2 dtk, batas 87-95; pemilik meminta 1,5-2,5 menit). Lint tidak diubah. metadata.json dan thumbnail belum dibuat.
 - Berikutnya: pemilik menonton; terima atau minta ulang cacat kecil S06, S09, S12; sebelum unggah buat metadata dan tandai konten AI. Status jadwal belum "siap jadwal" sampai pemilik menyetujui video.
+
+## 29 Nov 2026 pagi: Sinyal Wow tayang
+- Permintaan pemilik di chat: jadwal 30/11 19.00, diubah ke 29/11 19.00, lalu "langsung buat publik saja". Diunggah private berjadwal (run 46218036893), lalu dijadikan public (run 46218275417). https://youtu.be/EUtPPuheCGs
+- Manual di Studio bila mau: komentar disematkan (teks di copywriting.md).

@@ -86,3 +86,7 @@
 1. cuts.json dari tebakan jeda salah di S04-S06 (sekitar 3 dtk) karena ejaan huruf "6EQUJ5" berjeda panjang. Diterapkan: diperiksa dengan DTW seluruh naskah sebelum merakit; usul: potong_vo selalu diverifikasi DTW sebelum durasi klip ditetapkan (di sini klip S04 jadi kependekan 2 dtk dan harus diperlambat).
 2. Render menahan 3 klip mentah di RAM dan terbunuh (7 GB). Diterapkan: tiap klip disiapkan ke FFV1 lalu dibaca berurutan; render ulang selesai.
 3. Salin 116 MB ke ASUS gagal 2 dari 2 (batas waktu); 43 MB berhasil. Usul: salin versi <=45 MB.
+
+## 2026-11-29 (unggah Sinyal Wow)
+1. Jalur POSA belum bisa menjadwalkan unggahan. Diterapkan: input `publish_at` (publishAt YouTube) di upload.py dan produksi-posa.yml; 1 dari 1 jadwal tercatat sesuai di YouTube. Tayang otomatisnya belum teruji karena video langsung dipublikasikan.
+2. Subtitle API masih gagal (403 scope) pada unggahan ini juga; perlu token dengan scope youtube.force-ssl.

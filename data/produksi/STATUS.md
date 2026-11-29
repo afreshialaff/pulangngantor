@@ -123,3 +123,8 @@ Catatan run 25 Nov 2026: Part 1 tidak perlu estimasi kredit baru (gambar, klip, 
 ## 29 Nov 2026 pagi: Sinyal Wow tayang
 - Permintaan pemilik di chat: jadwal 30/11 19.00, diubah ke 29/11 19.00, lalu "langsung buat publik saja". Diunggah private berjadwal (run 46218036893), lalu dijadikan public (run 46218275417). https://youtu.be/EUtPPuheCGs
 - Manual di Studio bila mau: komentar disematkan (teks di copywriting.md).
+
+## Sesi 28-29 Nov 2026: Ramayana Part 3 (permintaan pemilik di chat)
+- Tahap tercapai: riset, naskah 48 scene, 48 gambar Flow lolos QC dan diberi nama, VO terunduh dan diukur (524,6 dtk), prompt video, copywriting. Rincian di `2026-11-22-ramayana-3-pengasingan-perang/produksi.md`.
+- Dibutuhkan dari pemilik: (1) upscale S01-S48; (2) setujui suara VO (B dipakai) atau pilih A/C.
+- Retrospektif: agen Flow dibatasi 24 generate per permintaan; sambungan Chrome/laptop sempat putus; unduhan hanya masuk Downloads bila memakai Chrome di laptop pemilik; kirim berkas ke laptop dalam batch kecil.

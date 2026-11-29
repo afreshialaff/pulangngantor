@@ -23,19 +23,19 @@ Menurutmu, sudah adilkah Rama kepada Sinta? Tulis di kolom komentar.
 
 PENANDA WAKTU
 0:00 Hampir Jadi Raja
-0:21 Bisikan di Istana
-0:53 Berangkat ke Hutan
-1:46 Dari Hutan ke Hutan
-2:25 Jebakan Kijang Emas
-3:24 Sinta Diculik
-4:02 Mencari Sinta
-4:23 Rama Bertemu Hanoman
-5:14 Lompatan ke Alengka
-6:05 Perang Besar
-6:54 Rahwana Gugur
-7:24 Ujian Api
-7:44 Versi Jawa
-7:55 Pulang ke Ayodhya
+0:23 Bisikan di Istana
+0:58 Berangkat ke Hutan
+1:51 Dari Hutan ke Hutan
+2:36 Jebakan Kijang Emas
+3:45 Sinta Diculik
+4:29 Mencari Sinta
+4:52 Rama Bertemu Hanoman
+5:51 Lompatan ke Alengka
+6:50 Perang Besar
+7:48 Rahwana Gugur
+8:22 Ujian Api
+8:44 Versi Jawa
+8:55 Pulang ke Ayodhya
 
 Sumber dan referensi
 Valmiki Ramayana: Ayodhyakanda (sarga 9, 11, 19, 64, 112, 115), Aranyakanda (18, 34, 43, 45, 51, 67, 68, 72, 74), Kishkindhakanda (5, 6, 10, 14, 17, 18, 44, 47, 58, 66), Sundarakanda (1, 15, 36, 37, 53, 54), Yuddhakanda (16, 22, 50, 59, 67, 90, 108, 111, 115, 116, 118, 128)
@@ -64,5 +64,5 @@ Hampir jadi raja, malah dibuang ke hutan. Istrinya diculik. Ini inti kisah Ramay
 ## Catatan unggah
 - Hari dan jam tayang menunggu keputusanmu. Unggah awal: private.
 - Centang pernyataan konten buatan AI.
-- Penanda waktu di atas masih perkiraan; disesuaikan dengan video final (termasuk intro).
+- Penanda waktu di atas dihitung dari durasi VO; geser lagi bila video final memakai intro.
 - Playlist: Sejarah Sisi Gelap.

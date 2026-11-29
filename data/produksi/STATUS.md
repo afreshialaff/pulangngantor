@@ -12,7 +12,7 @@
 | 2026-11-24-bumi-berhenti-5-detik (Short) | **SUDAH TAYANG** publik 26 Nov 2026 (X-e9THx36F8), masuk playlist | Selesai. Jangan diunggah ulang. Subtitle sudah terbakar di video |
 | 2026-11-22-ramayana-2-rama | **SUDAH TERUPLOAD** (konfirmasi pemilik 27 Nov 2026; 1r8pRi2lhck). upload.json masih mencatat private dan subtitle API gagal | Jangan diunggah atau dijadwalkan ulang. Belum dipastikan: status publik dan subtitle manual |
 | 2026-11-27-pareidolia-hantu (Short) | **SUDAH TAYANG** public 28 Nov 2026 (0Bp9u1RSxys), thumbnail dan playlist berhasil; subtitle API gagal (scope), subtitle sudah terbakar | Selesai. Jangan diunggah ulang. Lihat review.json: koreksi angka 58% hanya di deskripsi |
-| 2026-11-28-sinyal-wow (Short) | **SUDAH TAYANG** public 29 Nov 2026 (EUtPPuheCGs), thumbnail dan playlist berhasil; subtitle API gagal (scope), subtitle sudah terbakar | Selesai. Jangan diunggah ulang |
+| 2026-11-28-sinyal-wow (Short) | Diubah ke **PRIVATE** 29 Nov 10.09 atas permintaan pemilik (EUtPPuheCGs) | Tayang public 29 Nov 19.00 WIB ditangani sesi interaktif. Run lain jangan menyentuh atau mengunggah ulang |
 | 2026-11-22-ramayana-3-pengasingan-perang | riset, scenes.json, pelafalan | prompt_video, gambar |
 | 2026-11-22-ramayana-4-moksa | riset, scenes.json, pelafalan | prompt_video, gambar |
 

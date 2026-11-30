@@ -13,7 +13,7 @@
 | 2026-11-22-ramayana-2-rama | **SUDAH TERUPLOAD** (konfirmasi pemilik 27 Nov 2026; 1r8pRi2lhck). upload.json masih mencatat private dan subtitle API gagal | Jangan diunggah atau dijadwalkan ulang. Belum dipastikan: status publik dan subtitle manual |
 | 2026-11-27-pareidolia-hantu (Short) | **SUDAH TAYANG** public 28 Nov 2026 (0Bp9u1RSxys), thumbnail dan playlist berhasil; subtitle API gagal (scope), subtitle sudah terbakar | Selesai. Jangan diunggah ulang. Lihat review.json: koreksi angka 58% hanya di deskripsi |
 | 2026-11-28-sinyal-wow (Short) | **SUDAH TAYANG** public 29 Nov 2026 19.01 WIB (EUtPPuheCGs), thumbnail dan playlist berhasil; subtitle API gagal (scope), subtitle sudah terbakar | Selesai. Jangan diunggah ulang |
-| 2026-11-22-ramayana-3-pengasingan-perang | riset, scenes.json, pelafalan | prompt_video, gambar |
+| 2026-11-22-ramayana-3-pengasingan-perang | gambar, VO (524,6 dtk), prompt video; klip 39/48 (cek 30 Nov) | **Menunggu klip pemilik** S40-S48; ulang S09, S13, S39 (lihat qc_klip.md) |
 | 2026-11-22-ramayana-4-moksa | riset, scenes.json, pelafalan | prompt_video, gambar |
 
 Run tanpa topik: baca tabel ini, jangan menebak; minta pemilik memilih part/topik.
@@ -128,3 +128,11 @@ Catatan run 25 Nov 2026: Part 1 tidak perlu estimasi kredit baru (gambar, klip, 
 - Tahap tercapai: riset, naskah 48 scene, 48 gambar Flow lolos QC dan diberi nama, VO terunduh dan diukur (524,6 dtk), prompt video, copywriting. Rincian di `2026-11-22-ramayana-3-pengasingan-perang/produksi.md`.
 - Dibutuhkan dari pemilik: (1) upscale S01-S48; (2) setujui suara VO (B dipakai) atau pilih A/C.
 - Retrospektif: agen Flow dibatasi 24 generate per permintaan; sambungan Chrome/laptop sempat putus; unduhan hanya masuk Downloads bila memakai Chrome di laptop pemilik; kirim berkas ke laptop dalam batch kecil.
+
+## Run terjadwal 30 Nov 2026 (dipicu sekitar 13.41 WIB)
+- ASUS (laptop-e7b7q717) terhubung di awal run; sesudah pemeriksaan klip, perangkat tidak terjangkau (2 percobaan), jadi folder klip tidak bisa dicek ulang sebelum laporan. `git push --dry-run` lolos sesudah checkout main.
+- Topik: Ramayana Part 3, tahap 4. **Menunggu klip pemilik**: S01-S39 ada, S40-S48 belum. Tidak membuat klip, tidak membuka browser.
+- QC: 39/39 lolos teknis; temuan visual di 16 klip (3 disarankan ulang: S09, S13, S39). Rincian: `2026-11-22-ramayana-3-pengasingan-perang/qc_klip.md`.
+- Modul A: tidak ada topik lain yang bisa dimajukan (Ramayana 4 belum ada instruksi, Voynich menunggu keputusan); `USULAN-TOPIK.md` diberi catatan 30 Nov.
+- Estimasi kredit: run ini 0 (tahap 2 dan 5 Part 3 sudah selesai; tidak ada kredit baru sampai rakit).
+- Dibutuhkan dari pemilik: (1) klip S40-S48; (2) S09, S13, S39 digenerate ulang; S24, S34 pilih ulang atau potong+lambat; setujui potong+lambat S02, S10, S21, S28, S31; (3) setujui suara VO Part 3; (4) pilih judul dan teks thumbnail di copywriting.md; (5) keputusan Voynich; (6) Ramayana 2: pastikan status publik dan subtitle.

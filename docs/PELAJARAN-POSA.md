@@ -90,3 +90,9 @@
 ## 2026-11-29 (unggah Sinyal Wow)
 1. Jalur POSA belum bisa menjadwalkan unggahan. Diterapkan: input `publish_at` (publishAt YouTube) di upload.py dan produksi-posa.yml; 1 dari 1 jadwal tercatat sesuai di YouTube. Tayang otomatisnya belum teruji karena video langsung dipublikasikan.
 2. Subtitle API masih gagal (403 scope) pada unggahan ini juga; perlu token dengan scope youtube.force-ssl.
+
+## 2026-11-30 (run terjadwal, klip Ramayana Part 3 39/48)
+1. `tools/qc_klip.py` hanya bisa Short. Diterapkan: `--format panjang` (slot dari durasi.json, 1920x1080, lembar 1 fps); sebelum 0 dari 39 klip panjang bisa dicek otomatis, sesudah 39/39. Mode Short hanya diuji dengan folder klip kosong (0/14 terbaca).
+2. Lolos teknis 39/39, tetapi 16 klip punya temuan visual, sebagian besar transisi/kembali ke bidikan awal di sekitar 2-3 dtk terakhir. Usul: periksa tiap batch 5-10 klip sebelum lanjut, dan perhatikan ujung klip pada 3-6 fps; lembar 1 fps melewatkan sebagian dissolve.
+3. Tabel STATUS.md tertinggal (tertulis "prompt_video, gambar" padahal 39 klip sudah ada). Diterapkan: baris Part 3 diperbarui. Usul: sesi interaktif memperbarui tabel, bukan hanya catatan di bawahnya.
+

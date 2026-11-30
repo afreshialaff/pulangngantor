@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""QC awal klip Short (tahap 4): kelengkapan, resolusi, fps, durasi vs slot VO, lembar kontak.
+"""QC awal klip (tahap 4): kelengkapan, resolusi, fps, durasi vs slot VO, lembar kontak.
 
 python tools/qc_klip.py data/produksi/<tgl> --klip <folder S01.mp4..> [--sheet <folder>]
 
-Slot VO dibaca dari <folder produksi>/cuts.json (daftar batas detik). Lembar kontak tetap
-harus dilihat mata: morphing, dissolve, atau wajah berubah tidak terdeteksi otomatis.
+Short (default): slot VO dibaca dari <folder produksi>/cuts.json (daftar batas detik), 1080x1920.
+--format panjang: slot dari <folder produksi>/durasi.json ({"S01": detik, ...}), 1920x1080, lembar 1 fps.
+Lembar kontak tetap harus dilihat mata: morphing, dissolve, atau wajah berubah tidak terdeteksi otomatis.
 """
 import argparse
 import json
@@ -25,21 +26,29 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("produksi")
     ap.add_argument("--klip", required=True)
-    ap.add_argument("--sheet", help="folder keluaran lembar kontak (4 frame per detik)")
+    ap.add_argument("--sheet", help="folder keluaran lembar kontak (Short 4 fps, panjang 1 fps)")
+    ap.add_argument("--format", choices=["short", "panjang"], default="short")
     a = ap.parse_args()
-    cuts = json.load(open(os.path.join(a.produksi, "cuts.json"), encoding="utf-8"))
+    panjang = a.format == "panjang"
+    berkas = "durasi.json" if panjang else "cuts.json"
+    with open(os.path.join(a.produksi, berkas), encoding="utf-8") as f:
+        data = json.load(f)
+    if panjang:
+        slots = sorted(data.items())
+    else:
+        slots = [(f"S{i:02d}", s - m) for i, (m, s) in enumerate(zip(data, data[1:]), 1)]
+    ukuran, fps_lembar, lebar = ((1920, 1080), 1, 384) if panjang else ((1080, 1920), 4, 270)
     if a.sheet:
         os.makedirs(a.sheet, exist_ok=True)
     kurang, masalah = [], 0
-    for i, (mulai, selesai) in enumerate(zip(cuts, cuts[1:]), 1):
-        nama, slot = f"S{i:02d}", selesai - mulai
+    for nama, slot in slots:
         path = os.path.join(a.klip, nama + ".mp4")
         if not os.path.exists(path):
             kurang.append(nama)
             continue
         w, h, fps, dur = probe(path)
         sebab = []
-        if (w, h) != (1080, 1920):
+        if (w, h) != ukuran:
             sebab.append(f"resolusi {w}x{h}")
         if fps != "24/1":
             sebab.append(f"fps {fps}")
@@ -48,11 +57,11 @@ def main():
         masalah += bool(sebab)
         print(f"{nama}: {dur:.2f} dtk / slot {slot:.2f} dtk, {w}x{h} {fps} -> {'; '.join(sebab) or 'OK teknis'}")
         if a.sheet:
-            baris = int(dur * 4 // 8) + 1
+            baris = -(-int(dur * fps_lembar + 0.999) // 8)
             subprocess.check_call(["ffmpeg", "-v", "error", "-y", "-i", path, "-vf",
-                                   f"fps=4,scale=270:-1,tile=8x{baris}", "-frames:v", "1",
+                                   f"fps={fps_lembar},scale={lebar}:-1,tile=8x{baris}", "-frames:v", "1",
                                    os.path.join(a.sheet, nama + ".jpg")])
-    print(f"Ada {len(cuts) - 1 - len(kurang)}/{len(cuts) - 1} klip; belum ada: {', '.join(kurang) or '-'}")
+    print(f"Ada {len(slots) - len(kurang)}/{len(slots)} klip; belum ada: {', '.join(kurang) or '-'}")
     sys.exit(1 if kurang or masalah else 0)
 
 

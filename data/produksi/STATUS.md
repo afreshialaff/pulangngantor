@@ -136,3 +136,7 @@ Catatan run 25 Nov 2026: Part 1 tidak perlu estimasi kredit baru (gambar, klip, 
 - Modul A: tidak ada topik lain yang bisa dimajukan (Ramayana 4 belum ada instruksi, Voynich menunggu keputusan); `USULAN-TOPIK.md` diberi catatan 30 Nov.
 - Estimasi kredit: run ini 0 (tahap 2 dan 5 Part 3 sudah selesai; tidak ada kredit baru sampai rakit).
 - Dibutuhkan dari pemilik: (1) klip S40-S48; (2) S09, S13, S39 digenerate ulang; S24, S34 pilih ulang atau potong+lambat; setujui potong+lambat S02, S10, S21, S28, S31; (3) setujui suara VO Part 3; (4) pilih judul dan teks thumbnail di copywriting.md; (5) keputusan Voynich; (6) Ramayana 2: pastikan status publik dan subtitle.
+
+## 6 Des 2026: Ramayana Part 3, klip lengkap (sesi interaktif)
+- Klip S40-S48 dibuat di Nexabot (0 kredit, unlimited); klip anomali digenerate ulang atau diperbaiki (potong+lambat). 48/48 klip ada di `Downloads/RAMAYANA PART 3/CLIP VIDEO/`; berkas pakai per scene di `qc_klip.md` (update 6 Des). Tidak ada unggah/jadwal.
+- Dibutuhkan dari pemilik: (1) keputusan S20, S22, S23, S32, S38 dan catatan S34_v2/S09_v2/S45/S46; (2) setujui suara VO; (3) izin lanjut rakit (hapus bintang Gemini, matikan audio klip); (4) judul dan thumbnail; (5) Voynich; (6) status Ramayana 2.

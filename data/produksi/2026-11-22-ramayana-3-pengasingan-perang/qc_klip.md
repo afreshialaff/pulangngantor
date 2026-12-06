@@ -35,3 +35,33 @@ Cara: lembar kontak 1 fps (39 klip), deteksi lompatan antar frame, lalu potongan
 - Gambar upscale tidak dibandingkan dengan bingkai awal klip.
 - VO belum didengarkan; persetujuan pemilik atas suara belum tercatat.
 - `naskah.json`, `metadata.json`, `review.json` belum ada di folder ini.
+
+## Update 6 Des 2026: klip S40-S48 dibuat, klip anomali diperbaiki (sesi interaktif, Nexabot)
+Folder klip: `Downloads/RAMAYANA PART 3/CLIP VIDEO/`. Semua berkas baru; berkas asli pemilik tidak diubah. Sekarang 48/48 klip ada. Nexabot: Start Frame to Video, 1080p, Landscape, Unlimited (0 kredit). Output 1920x1080, 24 fps, trek audio ikut (matikan saat rakit). Bintang Gemini masih ada (hapus saat rakit).
+
+### Klip baru S40-S48
+| Scene | Berkas pakai | Hasil |
+|---|---|---|
+| S40 | S40_v2 | v1 dissolve kembali ke bingkai awal ~9,7 dtk; v2 bersih |
+| S41 | S41 | bersih (12 dtk, VO 10,95) |
+| S42 | S42 | bersih |
+| S43 | S43_v2 | v1 ledakan lalu crossfade ke Rama menarik busur lagi; v2 bersih |
+| S44 | S44 | stabil |
+| S45 | S45 | diterima; Rama keluar bingkai karena push-in ke Sinta (prompt minta Rama berpaling) |
+| S46 | S46 | diterima; lompatan komposisi kecil ~7,4 dtk |
+| S47 | S47 | pan halus, burung muncul |
+| S48 | S48_v2 | v1 perempuan berbaju emas baru masuk ~6 dtk; v2 bersih |
+
+### Klip lama yang diperbaiki
+| Scene | Berkas pakai | Cara / hasil |
+|---|---|---|
+| S09 | S09_v2 | generate ulang: tanpa dissolve/tokoh ketiga; ada lompatan lebar ke close-up ~6,6 dtk (dapat diterima) |
+| S13 | S13_v2 | empat tokoh tetap ada, bersih |
+| S24 | S24_v2 | bersih (Laksmana ada sesuai bingkai awal) |
+| S34 | S34_v2 | satu Sinta saja; dissolve singkat (~0,5 dtk) ke close-up Sinta sekitar 7,5 dtk, terbaca seperti pindah bidikan: keputusan pemilik |
+| S39 | S39_v2 | sepuluh kepala tetap, sangat halus |
+| S02, S10, S14, S21, S28, S31 | `Sxx_fix` | potong sebelum cacat + perlambat sampai pas VO (tanpa audio, crf 20); ujung diperiksa stabil |
+
+### Masih keputusan pemilik
+- S20 (terima), S22, S23, S32, S38 (terima atau ulang), catatan S45/S46, S09_v2 dan S34_v2 (pindah bidikan di tengah).
+- Belum dikerjakan: persetujuan suara VO, rakit, hapus bintang Gemini, judul/thumbnail, metadata. Tidak ada tahap 8 (tanpa jadwal/unggah).

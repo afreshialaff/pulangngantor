@@ -96,3 +96,9 @@
 2. Lolos teknis 39/39, tetapi 16 klip punya temuan visual, sebagian besar transisi/kembali ke bidikan awal di sekitar 2-3 dtk terakhir. Usul: periksa tiap batch 5-10 klip sebelum lanjut, dan perhatikan ujung klip pada 3-6 fps; lembar 1 fps melewatkan sebagian dissolve.
 3. Tabel STATUS.md tertinggal (tertulis "prompt_video, gambar" padahal 39 klip sudah ada). Diterapkan: baris Part 3 diperbarui. Usul: sesi interaktif memperbarui tabel, bukan hanya catatan di bawahnya.
 
+
+## 2026-12-06 (klip Ramayana Part 3 via Nexabot)
+1. Nexabot sering menutup klip dengan dissolve/loop kembali ke bingkai awal, dan kadang menambah tokoh. Diterapkan: prompt diperkuat ("one single continuous take", hanya tokoh di bingkai awal, "final frame is a later, calmer moment, never return to the opening pose, no loop") plus negatif "no dissolve, no crossfade, no double exposure"; slider durasi = ceil(VO). Dari 9 klip baru, 7 bersih di percobaan pertama atau kedua; S34 v2 masih punya dissolve kecil.
+2. Cacat hanya di ujung: potong sebelum cacat lalu perlambat (`setpts`) sampai pas VO, `-an`, crf 20, `-t` sedikit di atas VO. Berkas >25 MB tidak bisa dikomit dari folder outputs: kirim dulu lewat SendUserFile lalu komit dengan fileUuid.
+3. Hasil Nexabot kedaluwarsa: unduh segera setelah selesai. Jeda Generate sekitar 1-2 menit; tab Chrome bisa tertidur (0x0), buka tab baru dan atur ulang mode/resolusi. `browser_batch` dengan >11 wait 10 dtk bisa timeout.
+4. Usul: periksa tiap klip baru (lembar kontak + selisih frame) sebelum generate berikutnya agar ulang bisa langsung dalam batch.

@@ -140,3 +140,9 @@ Catatan run 25 Nov 2026: Part 1 tidak perlu estimasi kredit baru (gambar, klip, 
 ## 6 Des 2026: Ramayana Part 3, klip lengkap (sesi interaktif)
 - Klip S40-S48 dibuat di Nexabot (0 kredit, unlimited); klip anomali digenerate ulang atau diperbaiki (potong+lambat). 48/48 klip ada di `Downloads/RAMAYANA PART 3/CLIP VIDEO/`; berkas pakai per scene di `qc_klip.md` (update 6 Des). Tidak ada unggah/jadwal.
 - Dibutuhkan dari pemilik: (1) keputusan S20, S22, S23, S32, S38 dan catatan S34_v2/S09_v2/S45/S46; (2) setujui suara VO; (3) izin lanjut rakit (hapus bintang Gemini, matikan audio klip); (4) judul dan thumbnail; (5) Voynich; (6) status Ramayana 2.
+
+## 6 Des 2026 (malam): Ramayana Part 3 dirakit (permintaan pemilik di chat)
+- Hasil: `Downloads/RAMAYANA PART 3/RAMAYANA_PART3_final_1080p.mp4` (1920x1080, 24 fps, 9 mnt 41 dtk, 320 MB, -14,5 LUFS, puncak -1,3 dB), plus `RAMAYANA_PART3_subtitle.srt` dan `RAMAYANA_PART3_penanda_waktu.txt`. Intro + 48 scene + outro; subtitle terbakar; bintang Gemini dihapus tanpa crop; backsound orisinal per suasana; transisi fade 0,5 dtk (fadeblack antar bagian). Belum diunggah, tidak dijadwalkan.
+- Catatan jujur: musik dan suara belum didengarkan (hanya diukur); subtitle dikunci ke jeda napas VO (122 dari 128 batas tepat), bukan ASR; sisa bintang hanya tampak samar di beberapa latar bertekstur bila diperbesar. Suara VO belum disetujui pemilik. Klip S20, S22, S23, S32, S38, S34_v2 dipakai apa adanya.
+- Master 1,1 GB (crf 18) hanya ada di sesi ini; yang disimpan di laptop versi 320 MB. Skrip: `tools/rakit_panjang/`.
+- Dibutuhkan dari pemilik: tonton dan setujui (VO, musik, subtitle, transisi); judul/thumbnail (copywriting.md; penanda waktu baru ada di berkas di atas); izin unggah private; Voynich; Ramayana 2.

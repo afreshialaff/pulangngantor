@@ -102,3 +102,10 @@
 2. Cacat hanya di ujung: potong sebelum cacat lalu perlambat (`setpts`) sampai pas VO, `-an`, crf 20, `-t` sedikit di atas VO. Berkas >25 MB tidak bisa dikomit dari folder outputs: kirim dulu lewat SendUserFile lalu komit dengan fileUuid.
 3. Hasil Nexabot kedaluwarsa: unduh segera setelah selesai. Jeda Generate sekitar 1-2 menit; tab Chrome bisa tertidur (0x0), buka tab baru dan atur ulang mode/resolusi. `browser_batch` dengan >11 wait 10 dtk bisa timeout.
 4. Usul: periksa tiap klip baru (lembar kontak + selisih frame) sebelum generate berikutnya agar ulang bisa langsung dalam batch.
+
+## 2026-12-06 (rakit video panjang Ramayana Part 3)
+1. Hapus bintang Gemini 1080p: pembalikan alpha putih saja meninggalkan bidang gelap dan garis tepi. Diterapkan: model f = 0,68 b + 75,9, koreksi frekuensi rendah dari inpaint tepi, lalu cincin tipis (bersih di 8 dari 8 sampel; cincin lebar menimbulkan noda di latar bertekstur). Peta bentuk dari batas bawah piksel di ~900 frame.
+2. Subtitle bocor "\N" tampil harfiah akibat prioritas operator `chr(92)+'N'.join(...)`. Diterapkan: periksa satu frame berisi subtitle sebelum render penuh; render 1,1 GB dua kali (tiap ulang 25 menit).
+3. xfade menolak input dengan timebase berbeda (intro/outro vs perantara). Diterapkan: `fps=24,settb=1/24` pada tiap input.
+4. Klip hanya sedikit lebih panjang dari VO, jadi slot ditambah transisi + jeda harus diisi perlambatan: dibatasi 1,12x, sisa ditahan di bawah transisi. Usul: minta Nexabot durasi VO+2 dtk untuk klip berikutnya.
+5. Keluaran crf 18 untuk 10 menit 1080p = 1,1 GB: tak bisa dikirim. Versi 5 Mbps (320 MB) berhasil dikirim lewat SendUserFile lalu ditulis ke laptop.

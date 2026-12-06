@@ -146,3 +146,8 @@ Catatan run 25 Nov 2026: Part 1 tidak perlu estimasi kredit baru (gambar, klip, 
 - Catatan jujur: musik dan suara belum didengarkan (hanya diukur); subtitle dikunci ke jeda napas VO (122 dari 128 batas tepat), bukan ASR; sisa bintang hanya tampak samar di beberapa latar bertekstur bila diperbesar. Suara VO belum disetujui pemilik. Klip S20, S22, S23, S32, S38, S34_v2 dipakai apa adanya.
 - Master 1,1 GB (crf 18) hanya ada di sesi ini; yang disimpan di laptop versi 320 MB. Skrip: `tools/rakit_panjang/`.
 - Dibutuhkan dari pemilik: tonton dan setujui (VO, musik, subtitle, transisi); judul/thumbnail (copywriting.md; penanda waktu baru ada di berkas di atas); izin unggah private; Voynich; Ramayana 2.
+
+## 6 Des 2026 sore: Ramayana Part 3 dijadwalkan (permintaan pemilik di chat)
+- Diunggah private lewat run POSA 47625264106 (sukses), tayang otomatis 6 Des 2026 19.00 WIB (publishAt tercatat 12:00Z). https://youtu.be/C_9PfouhtuU. Judul: "Kisah Rama dan Sinta: Dibuang, Diculik, Direbut Kembali". Playlist Sejarah Sisi Gelap. Thumbnail baru dipasang (Sinta, pertapa palsu, bayangan Rahwana; teks "RAMA DIBUANG, SINTA DICULIK").
+- Subtitle YouTube (SRT) gagal diunggah lagi (token tanpa scope caption); subtitle sudah terbakar di video. Tayang otomatis belum teruji sampai jam 19.00; cek di Studio.
+- Pemilik belum menonton video akhir; bila ada yang salah sebelum 19.00, ubah ke private/ganti jadwal di Studio.

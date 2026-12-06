@@ -1,0 +1,16 @@
+{
+ "status": "lolos",
+ "diperiksa": "2026-12-06",
+ "oleh": "POSA (QC teknis otomatis) atas perintah pemilik di chat untuk menjadwalkan tayang 6 Des 2026 19.00 WIB",
+ "video": "RAMAYANA_PART3_final_1080p.mp4: 1920x1080, 24 fps, 581 dtk (intro + 48 scene + outro), subtitle terbakar, bintang Gemini dihapus",
+ "loudness_lufs": -14.5,
+ "true_peak_dbtp": -1.3,
+ "qc_lint": "tanpa GAGAL (peringatan: jadwal_tayang, naskah.json)",
+ "peringatan": [
+  "musik latar dan suara narator belum didengarkan oleh agen (hanya diukur)",
+  "subtitle disejajarkan dari jeda napas VO, bukan ASR",
+  "suara VO belum disetujui pemilik secara tertulis",
+  "pemilik belum menonton hasil akhir sebelum dijadwalkan; video private sampai jam tayang"
+ ],
+ "privacy_upload": "private + publishAt 2026-12-06T19:00:00+07:00"
+}
